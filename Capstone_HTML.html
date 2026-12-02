@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Khana Kha Lo - a food delivery menu page built with HTML5 and CSS3.">
+  <title>Khana Kha Lo - Food Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Irish+Grover&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Capstone_css.css">
+  <script>console.log("A big Shout out to anyone who found this log!")</script>
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <a class="logo" href="#top">Khana Kha Lo</a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="#top">Home</a></li>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#restaurants">Restaurants</a></li>
+        <li><a href="#prices">Prices</a></li>
+        <li><a href="#order">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+  
+    <section class="hero">
+      <div class="hero-text">
+        <p class="tag">Delivery in at most 300 minutes if we are a real restaurant</p>
+        <h1>Khana <span class="highlight">Kha Lo</span></h1>
+        <p>Hot, fresh and tasty food from the best restaurants in your Imagination.</p>
+
+        <form class="search-form" action="#menu" method="get">
+          <label for="search">Search your cravings</label>
+          <input type="search" id="search" name="q" placeholder="Search your cravings">
+          <button type="submit">Search</button>
+        </form>
+      </div>
+      <img class="hero-img" src="images/thali.svg" alt="A thali with dal, paneer, rice and roti" width="400" height="300">
+    </section>
+
+
+    <section id="featured" class="section">
+      <h2>Featured today</h2>
+      <article class="featured-card">
+        <img src="images/biryani.svg" alt="Hyderabadi biryani in a bowl" width="400" height="300">
+        <div class="featured-info">
+          <h3>Hyderabadi  Dum Biryani</h3>
+          <p>Slow-cooked basmati rice layered with , saffron and fried onions.</p>
+          <ul>
+            <li>Served with raita</li>
+            <li>Serves 1 to 2 people</li>
+            <li>Rating: 4.7 out of 5</li>
+          </ul>
+          <p class="price">Rs. 329</p>
+          <a class="button" href="#order">Order now</a>
+        </div>
+      </article>
+    </section>
+
+    
+    <section class="section tinted">
+      <h2>What's on your mind?</h2>
+      <ul class="category-list">
+        <li><a href="#burgers"><img src="images/burger.svg" alt="" width="76" height="75"><span>Burger</span></a></li>
+        <li><a href="#pizza"><img src="images/pizza.svg" alt="" width="76" height="75"><span>Pizza</span></a></li>
+        <li><a href="#biryani"><img src="images/biryani.svg" alt="" width="76" height="75"><span>Biryani</span></a></li>
+        <li><a href="#snacks"><img src="images/snacks.svg" alt="" width="76" height="75"><span>Snacks</span></a></li>
+      </ul>
+    </section>
+
+   
+    <section id="menu" class="section">
+      <h2>Our menu</h2>
+
+      <h3 id="burgers" class="category-title">Burgers</h3>
+      <div class="menu-grid">
+        <article class="dish">
+          <span class="badge">20% OFF</span>
+          <img src="images/burger.svg" alt="Aloo tikki burger" width="400" height="300">
+          <h4>Aloo Tikki Burger</h4>
+          <p>Crispy potato patty with mint mayo.</p>
+          <p class="price">Rs. 99</p>
+        </article>
+        <article class="dish">
+          <img src="images/burger.svg" alt=" zinger burger" width="400" height="300">
+          <h4> Zinger Burger</h4>
+          <p>Spicy fried with cheese.</p>
+          <p class="price">Rs. 169</p>
+        </article>
+        <article class="dish">
+          <img src="images/burger.svg" alt="Paneer burger" width="400" height="300">
+          <h4>Paneer Burger</h4>
+          <p>Grilled paneer with spicy sauce.</p>
+          <p class="price">Rs. 129</p>
+        </article>
+        <article class="dish">
+          <img src="images/burger.svg" alt="Cheese burst burger" width="400" height="300">
+          <h4>Cheese Burst Burger</h4>
+          <p>Double cheese and crunchy lettuce.</p>
+          <p class="price">Rs. 149</p>
+        </article>
+      </div>
+
+      <h3 id="pizza" class="category-title">Pizza</h3>
+      <div class="menu-grid">
+        <article class="dish">
+          <img src="images/pizza.svg" alt="Margherita pizza" width="400" height="300">
+          <h4>Margherita Pizza</h4>
+          <p>Tomato, mozzarella and fresh basil.</p>
+          <p class="price">Rs. 199</p>
+        </article>
+        <article class="dish">
+          <span class="badge">Bestseller</span>
+          <img src="images/pizza.svg" alt="Tandoori paneer pizza" width="400" height="300">
+          <h4>Tandoori Paneer Pizza</h4>
+          <p>Smoky paneer, capsicum and onion.</p>
+          <p class="price">Rs. 279</p>
+        </article>
+        <article class="dish">
+          <img src="images/pizza.svg" alt="Farmhouse pizza" width="400" height="300">
+          <h4>Farmhouse Pizza</h4>
+          <p>Onion, capsicum, tomato and mushroom.</p>
+          <p class="price">Rs. 249</p>
+        </article>
+        <article class="dish">
+          <img src="images/pizza.svg" alt="Pepperoni pizza" width="400" height="300">
+          <h4>Pepperoni Pizza</h4>
+          <p> pepperoni and extra cheese.</p>
+          <p class="price">Rs. 329</p>
+        </article>
+      </div>
+
+      <h3 id="biryani" class="category-title">Biryani</h3>
+      <div class="menu-grid">
+        <article class="dish">
+          <img src="images/biryani.svg" alt="Veg dum biryani" width="400" height="300">
+          <h4>Veg Dum Biryani</h4>
+          <p>Seasonal vegetables and saffron rice.</p>
+          <p class="price">Rs. 219</p>
+        </article>
+        <article class="dish">
+          <span class="badge">Free delivery</span>
+          <img src="images/biryani.svg" alt=" Biryani" width="400" height="300">
+          <h4> Biryani</h4>
+          <p>Tender with long-grain basmati.</p>
+          <p class="price">Rs. 389</p>
+        </article>
+        <article class="dish">
+          <img src="images/biryani.svg" alt="biryani" width="400" height="300">
+          <h4> Biryani</h4>
+          <p>Spiced rice .</p>
+          <p class="price">Rs. 179</p>
+        </article>
+        <article class="dish">
+          <img src="images/biryani.svg" alt="Paneer tikka biryani" width="400" height="300">
+          <h4>Paneer Tikka Biryani</h4>
+          <p>Paneer tikka layered in saffron rice.</p>
+          <p class="price">Rs. 249</p>
+        </article>
+      </div>
+
+      <h3 id="snacks" class="category-title">Snacks</h3>
+      <div class="menu-grid">
+        <article class="dish">
+          <img src="images/snacks.svg" alt="Punjabi samosas" width="400" height="300">
+          <h4>Punjabi Samosa (2 pcs)</h4>
+          <p>Flaky pastry filled with spiced potato.</p>
+          <p class="price">Rs. 40</p>
+        </article>
+        <article class="dish">
+          <span class="badge">New</span>
+          <img src="images/snacks.svg" alt="Chaat platter" width="400" height="300">
+          <h4>Chaat Platter</h4>
+          <p>Samosa chaat and papdi with chutneys.</p>
+          <p class="price">Rs. 149</p>
+        </article>
+        <article class="dish">
+          <img src="images/snacks.svg" alt="Veg spring rolls" width="400" height="300">
+          <h4>Veg Spring Rolls</h4>
+          <p>Crispy rolls with sweet chilli dip.</p>
+          <p class="price">Rs. 89</p>
+        </article>
+        <article class="dish">
+          <img src="images/snacks.svg" alt="Paneer pakora" width="400" height="300">
+          <h4>Paneer Pakora</h4>
+          <p>Besan-coated paneer fried golden.</p>
+          <p class="price">Rs. 99</p>
+        </article>
+      </div>
+    </section>
+
+    
+    <section id="restaurants" class="section tinted">
+      <h2>Popular near you</h2>
+      <div class="restaurant-list">
+        <article class="restaurant-card">
+          <img src="images/thali.svg" alt="Thali at The Spice Table" width="400" height="300">
+          <h3>The Spice Table <span class="rating">4.5 &#9733;</span></h3>
+          <p>North Indian &middot; Thali</p>
+          <p>25-30 min &middot; Rs. 200 for one</p>
+        </article>
+        <article class="restaurant-card">
+          <img src="images/buffet.svg" alt="Buffet at Tandoor Express" width="400" height="300">
+          <h3>Tandoor Express <span class="rating">4.3 &#9733;</span></h3>
+          <p>Punjabi &middot; Buffet</p>
+          <p>30-35 min &middot; Rs. 250 for one</p>
+        </article>
+        <article class="restaurant-card">
+          <img src="images/biryani.svg" alt="Biryani from Biryani Bazaar" width="400" height="300">
+          <h3>Biryani Bazaar <span class="rating">4.6 &#9733;</span></h3>
+          <p>Hyderabadi &middot; Biryani</p>
+          <p>35-40 min &middot; Rs. 300 for one</p>
+        </article>
+        <article class="restaurant-card">
+          <img src="images/pizza.svg" alt="Pizza from Slice of Italy ,jk" width="400" height="300">
+          <h3>Slice of Italy <span class="rating">4.2 &#9733;</span></h3>
+          <p>Italian &middot; Pizza</p>
+          <p>25-35 min &middot; Rs. 350 for one</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="prices" class="section">
+      <h2>Price list</h2>
+      <table>
+        <caption>Popular dishes at a glance</caption>
+        <thead>
+          <tr>
+            <th scope="col">Dish</th>
+            <th scope="col">Category</th>
+            <th scope="col">Type</th>
+            <th scope="col">Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Aloo Tikki Burger</td><td>Burger</td><td>Veg</td><td>Rs. 99</td></tr>
+          <tr><td> Zinger Burger</td><td>Burger</td><td>veg</td><td>Rs. 169</td></tr>
+          <tr><td>Margherita Pizza</td><td>Pizza</td><td>Veg</td><td>Rs. 199</td></tr>
+          <tr><td>Tandoori Paneer Pizza</td><td>Pizza</td><td>Veg</td><td>Rs. 279</td></tr>
+          <tr><td>Veg Dum Biryani</td><td>Biryani</td><td>Veg</td><td>Rs. 219</td></tr>
+          <tr><td> Biryani</td><td>Biryani</td><td>veg</td><td>Rs. 389</td></tr>
+          <tr><td>Punjabi Samosa (2 pcs)</td><td>Snacks</td><td>Veg</td><td>Rs. 40</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    
+    <section class="section tinted">
+      <h2>Offers for you</h2>
+      <img class="offer" src="images/offer.svg" alt="Special sale: up to 500% off on pizza combos" width="800" height="330">
+    </section>
+
+    
+    <section id="order" class="section">
+      <h2>Place your order</h2>
+      <form class="order-form" action="#order" method="post">
+        <fieldset>
+          <legend>Delivery details</legend>
+
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Your name , u got the Reference :) ?" required>
+
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+
+          <label for="dish">Choose a dish</label>
+          <select id="dish" name="dish">
+            <option>Aloo Tikki Burger</option>
+            <option>Margherita Pizza</option>
+            <option>Veg Dum Biryani</option>
+            <option>Punjabi Samosa</option>
+          </select>
+
+          <label for="address">Delivery address</label>
+          <textarea id="address" name="address" rows="3" placeholder="House no., street, landmark" required></textarea>
+        </fieldset>
+
+        <fieldset>
+          <legend>Payment method</legend>
+          <label><input type="radio" name="pay" value="upi" checked> UPI</label>
+          <label><input type="radio" name="pay" value="card"> Card</label>
+          <label><input type="radio" name="pay" value="cod"> Cash on delivery</label>
+          <label><input type="checkbox" name="terms" required> I agree to the terms ,iF not,  We will make u. HAHA</label>
+        </fieldset>
+
+        <button type="submit">Place order</button>
+      </form>
+    </section>
+
+  </main>
+
+ 
+  <footer class="site-footer">
+    <p class="logo-small">Khana Kha Lo</p>
+    <address>
+     Address: Your Imagination <br>
+      <a href="mailto:hello@khanakhalo.example">hello@khanakhalo.example , pls dont try , this is not a real email</a>
+    </address>
+    <ul class="footer-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#restaurants">Restaurants</a></li>
+      <li><a href="#order">Order</a></li>
+    </ul>
+    <p><small>&copy; Made by Navaditya  2026 Khana Kha Lo. .</small></p>
+  </footer>
+
+
+  <a class="floating-order" href="#order">Order now</a>
+
+</body>
+</html>
