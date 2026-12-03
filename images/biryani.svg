@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Biryani bowl illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a2a1a"/><stop offset="1" stop-color="#241109"/></linearGradient>
+    <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d27a3a"/><stop offset="1" stop-color="#8f4a1f"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="268" rx="130" ry="12" fill="#000" opacity=".4"/>
+  <path d="M72 164 H328 Q326 252 200 266 Q74 252 72 164Z" fill="url(#bowl)"/>
+  <path d="M82 150 Q90 78 200 72 Q310 78 318 150 Q200 188 82 150Z" fill="#f2c85b"/>
+  <g fill="#fff2c4" opacity=".9"><ellipse cx="140" cy="130" rx="9" ry="3"/><ellipse cx="190" cy="108" rx="9" ry="3" transform="rotate(25 190 108)"/><ellipse cx="240" cy="124" rx="9" ry="3" transform="rotate(-20 240 124)"/><ellipse cx="205" cy="146" rx="9" ry="3"/><ellipse cx="160" cy="152" rx="9" ry="3" transform="rotate(15 160 152)"/><ellipse cx="270" cy="146" rx="9" ry="3" transform="rotate(30 270 146)"/></g>
+  <g fill="#e07a1f"><ellipse cx="170" cy="120" rx="8" ry="3" transform="rotate(-25 170 120)"/><ellipse cx="226" cy="100" rx="8" ry="3" transform="rotate(35 226 100)"/><ellipse cx="256" cy="130" rx="8" ry="3"/></g>
+  
+  <g fill="#3f9a3a"><ellipse cx="150" cy="104" rx="14" ry="7" transform="rotate(-30 150 104)"/><ellipse cx="262" cy="104" rx="14" ry="7" transform="rotate(30 262 104)"/></g>
+  <path d="M238 78 q18 -4 24 14 q-14 6 -24 -14Z" fill="#c8301d"/>
+</svg>
