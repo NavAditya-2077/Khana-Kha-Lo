@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="North Indian thali illustration">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a5a2e"/><stop offset="1" stop-color="#3a2a14"/></linearGradient></defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="200" cy="156" r="132" fill="#000" opacity=".3"/>
+  <circle cx="200" cy="150" r="130" fill="#c9cfd4"/><circle cx="200" cy="150" r="116" fill="#e6eaed"/>
+  <g stroke="#9aa3aa" stroke-width="2"><circle cx="150" cy="105" r="36" fill="#f2c230"/><circle cx="250" cy="105" r="36" fill="#d4501f"/><circle cx="145" cy="195" r="36" fill="#7a3a1d"/><circle cx="250" cy="195" r="30" fill="#fbfbf5"/></g>
+  <circle cx="150" cy="105" r="24" fill="#f7d768"/><circle cx="250" cy="105" r="24" fill="#e57443"/><circle cx="145" cy="195" r="24" fill="#96502a"/>
+  <circle cx="200" cy="150" r="30" fill="#e3b261" stroke="#b9873a" stroke-width="2"/>
+  <circle cx="190" cy="145" r="4" fill="#b9873a"/><circle cx="208" cy="156" r="4" fill="#b9873a"/>
+  <g fill="#3f9a3a"><ellipse cx="245" cy="100" rx="7" ry="3"/><ellipse cx="258" cy="110" rx="7" ry="3"/></g>
+</svg>
